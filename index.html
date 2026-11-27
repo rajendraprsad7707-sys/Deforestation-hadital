@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Watch – Forest and Habitat Project</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7f2;
+      color: #26352b;
+      line-height: 1.6;
+    }
+    header {
+      background: #244b35;
+      color: white;
+      padding: 18px 7%;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .logo { font-size: 22px; font-weight: bold; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      background: #e5eee2;
+      padding: 58px 7%;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 35px;
+      align-items: center;
+    }
+    .hero h1 { margin: 0 0 14px; font-size: clamp(30px, 5vw, 48px); line-height: 1.15; color: #244b35; }
+    .hero p { max-width: 620px; }
+    .hero img {
+      width: 100%; height: 260px; object-fit: cover;
+      border-radius: 8px;
+    }
+    .button {
+      display: inline-block; margin-top: 12px; padding: 10px 16px;
+      background: #356b49; color: white; text-decoration: none;
+      border-radius: 5px;
+    }
+    main { width: min(1050px, 88%); margin: auto; }
+    section { padding: 42px 0; }
+    h2 { color: #244b35; margin: 0 0 12px; font-size: 27px; }
+    .intro { max-width: 760px; color: #536257; }
+    .cards {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 16px; margin-top: 22px;
+    }
+    .card {
+      background: white; border: 1px solid #dce4d9;
+      border-radius: 7px; padding: 18px;
+    }
+    .card h3 { color: #315c3f; margin: 0 0 8px; }
+    .card p { margin: 0; color: #58645b; }
+    .photo-row {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+      margin-top: 20px;
+    }
+    .photo-row img { width: 100%; height: 190px; object-fit: cover; border-radius: 7px; }
+    .photo-row h3 { margin-bottom: 5px; color: #315c3f; }
+    .steps { padding-left: 22px; }
+    .steps li { margin: 9px 0; }
+    .form-box {
+      background: white; border: 1px solid #dce4d9;
+      border-radius: 7px; padding: 20px; max-width: 700px;
+    }
+    label { display: block; margin: 12px 0 5px; font-weight: bold; font-size: 14px; }
+    input, select, textarea {
+      width: 100%; padding: 10px; border: 1px solid #cbd6c9;
+      border-radius: 5px; font: inherit; background: #fff;
+    }
+    textarea { min-height: 95px; resize: vertical; }
+    button {
+      margin-top: 14px; padding: 10px 16px; border: 0;
+      border-radius: 5px; background: #356b49; color: white;
+      font: inherit; cursor: pointer;
+    }
+    #message { color: #315c3f; margin-top: 10px; }
+    .note { font-size: 13px; color: #667269; }
+    footer {
+      margin-top: 25px; padding: 22px 7%; text-align: center;
+      background: #244b35; color: white; font-size: 14px;
+    }
+    @media (max-width: 700px) {
+      .hero, .photo-row { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr; }
+      .hero { padding-top: 38px; }
+      nav { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <div class="logo">🌿 Green Watch</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#problems">Problems</a>
+        <a href="#monitoring">Monitoring</a>
+        <a href="#report">Report</a>
+        <a href="#help">What we can do</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Let's take care of our forests</h1>
+      <p>Forests give animals a place to live and help keep our environment healthy. This student project explains how we can notice changes in forest areas and spread awareness about protecting them.</p>
+      <a class="button" href="#monitoring">Explore the project</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=80" alt="Green forest with tall trees">
+  </div>
+
+  <main>
+    <section id="about">
+      <h2>About this project</h2>
+      <p class="intro">The aim of Green Watch is to understand deforestation and its effect on wildlife habitats. The website brings together basic information, examples of monitoring methods and a small form where visitors can record an environmental observation for this demonstration.</p>
+    </section>
+
+    <section id="problems">
+      <h2>What happens when forests are damaged?</h2>
+      <p class="intro">When trees are removed or a forest is divided into smaller areas, animals may lose food, shelter and safe paths to move from one place to another.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Loss of habitat</h3>
+          <p>Birds, insects and animals may lose the places where they find food, build nests and raise their young.</p>
+        </div>
+        <div class="card">
+          <h3>Soil and water problems</h3>
+          <p>Without enough trees, soil can wash away more easily and nearby water sources may be affected.</p>
+        </div>
+        <div class="card">
+          <h3>Climate impact</h3>
+          <p>Forests store carbon and influence local conditions. Losing them can add to environmental problems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="monitoring">
+      <h2>How can we monitor a forest?</h2>
+      <p class="intro">Forest monitoring means checking an area over time and looking for changes. Students can learn about these methods without entering unsafe or restricted forest areas.</p>
+      <div class="photo-row">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80" alt="View of a forest canopy">
+          <h3>Satellite images</h3>
+          <p>Images taken on different dates can help researchers notice changes in tree cover. They must check image dates, clouds and seasons before drawing conclusions.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80" alt="Natural forest landscape">
+          <h3>Field observations</h3>
+          <p>Trained forest staff and researchers can record tree health, wildlife signs and damage while following safety rules.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Useful websites for learning</h3>
+        <p><a href="https://www.globalforestwatch.org/map/" target="_blank" rel="noopener">Global Forest Watch – forest change maps</a></p>
+        <p><a href="https://www.fsi.nic.in/" target="_blank" rel="noopener">Forest Survey of India – forest reports</a></p>
+        <p><a href="https://firms.modaps.eosdis.nasa.gov/map/" target="_blank" rel="noopener">NASA FIRMS – satellite fire information</a></p>
+      </div>
+    </section>
+
+    <section id="report">
+      <h2>Record an observation</h2>
+      <p class="intro">Have you noticed litter, damaged trees or another environmental concern in a public place? You can enter a short note below. This is only a classroom demonstration.</p>
+      <div class="form-box">
+        <form id="observationForm">
+          <label for="place">Place or area</label>
+          <input id="place" type="text" maxlength="80" placeholder="For example: name of a public park" required>
+
+          <label for="kind">What did you notice?</label>
+          <select id="kind" required>
+            <option value="">Select one</option>
+            <option>Waste or plastic litter</option>
+            <option>Damaged trees</option>
+            <option>Possible habitat damage</option>
+            <option>Other environmental concern</option>
+          </select>
+
+          <label for="details">Short description</label>
+          <textarea id="details" maxlength="500" placeholder="Write what you observed..." required></textarea>
+
+          <button type="submit">Add observation</button>
+        </form>
+        <p id="message" role="status"></p>
+        <p class="note">Demo only: the observation appears on this page and is not sent to any government department or organisation. Do not enter your phone number, home address or other private details.</p>
+        <div id="observations"></div>
+      </div>
+    </section>
+
+    <section id="help">
+      <h2>What can we do?</h2>
+      <ul class="steps">
+        <li>Use paper carefully and reuse it when possible.</li>
+        <li>Keep parks and natural places free from litter.</li>
+        <li>Take part in tree-planting activities organised by trusted local groups.</li>
+        <li>Learn about native plants and wildlife in your area.</li>
+        <li>Share information from reliable environmental sources.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Green Watch – A student project on forest and habitat protection<br>
+    Educational website only. It does not provide live forest alerts.
+  </footer>
+
+  <script>
+    const form = document.getElementById('observationForm');
+    const observations = document.getElementById('observations');
+    const message = document.getElementById('message');
+
+    form.addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      const place = document.getElementById('place').value.trim();
+      const kind = document.getElementById('kind').value;
+      const details = document.getElementById('details').value.trim();
+
+      const item = document.createElement('div');
+      item.className = 'card';
+      item.style.marginTop = '12px';
+
+      const heading = document.createElement('h3');
+      heading.textContent = kind + ' – ' + place;
+
+      const description = document.createElement('p');
+      description.textContent = details;
+
+      item.appendChild(heading);
+      item.appendChild(description);
+      observations.prepend(item);
+
+      message.textContent = 'Your observation has been added to this page.';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
