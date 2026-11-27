@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ForestWatch India is an educational forest monitoring and conservation awareness website.">
+<title>ForestWatch India | Forest & Habitat Monitoring</title>
+<style>
+:root{--bg:#07150f;--panel:#10251a;--panel2:#153323;--green:#78d69a;--mint:#b8f0c8;--text:#eef8f0;--muted:#a9c0af;--line:#294936;--orange:#ffb86b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#173b28 0,transparent 32%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:var(--mint)}.wrap{width:min(1120px,92%);margin:auto}.nav{position:sticky;top:0;z-index:10;background:#07150feF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.navin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.15rem;font-weight:800;letter-spacing:.5px}.brand span{color:var(--green)}.links{display:flex;gap:20px;align-items:center}.links a{text-decoration:none;color:var(--muted);font-size:.9rem}.links a:hover{color:var(--mint)}.menu{display:none;background:var(--panel2);color:white;border:1px solid var(--line);padding:8px 12px;border-radius:8px}
+.hero{padding:76px 0 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}.eyebrow{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.75rem}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;margin:14px 0}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);max-width:590px;font-size:1.05rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--green);color:#082014;text-decoration:none;font-weight:800;border:0;cursor:pointer}.btn.secondary{background:transparent;color:var(--mint);border:1px solid var(--line)}.heroart{min-height:330px;border:1px solid var(--line);border-radius:24px;overflow:hidden;position:relative;background:linear-gradient(180deg,#244d34,#0d2117)}.heroart:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07150f 0%,transparent 65%),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=85') center/cover;opacity:.72}.heroquote{position:absolute;bottom:22px;left:24px;right:24px;font-size:1.2rem;font-weight:700}
+section{padding:58px 0;scroll-margin-top:76px}.sectionhead{max-width:680px;margin-bottom:26px}.sectionhead h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:7px 0}.sectionhead p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:20px}.stat .icon{font-size:1.5rem}.stat strong{display:block;font-size:1.8rem;margin:7px 0 0}.stat small,.muted{color:var(--muted)}.tag{display:inline-block;padding:4px 9px;border-radius:30px;background:#1d4930;color:var(--mint);font-size:.72rem;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.chartbox{height:260px;position:relative}.chartbox canvas{width:100%;height:100%}.mapbox{min-height:320px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#163c29,#0c2016);border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:25px}.mapbox .india{font-size:5rem}.mapbox p{max-width:480px;color:var(--muted)}.maplinks{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{overflow:hidden;padding:0}.feature img{width:100%;height:155px;object-fit:cover;display:block}.feature div{padding:17px}.feature h3{margin:0 0 6px}.feature p{margin:0;color:var(--muted);font-size:.92rem}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:.88rem;color:var(--mint)}input,select,textarea{width:100%;padding:12px;border-radius:9px;border:1px solid var(--line);background:#091a11;color:var(--text);font:inherit}textarea{min-height:110px;resize:vertical}.reports{margin-top:18px;display:grid;gap:10px}.reportitem{padding:13px;border:1px solid var(--line);border-radius:10px;background:#0a1b12}.notice{border-left:3px solid var(--orange);padding:12px 15px;background:#2b2115;border-radius:8px;color:#f8d7b1;font-size:.88rem}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step b{color:var(--green);font-size:1.4rem}.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:50px}.grid{grid-template-columns:repeat(2,1fr)}.featuregrid{grid-template-columns:1fr 1fr}.links{display:none;position:absolute;top:70px;left:0;right:0;background:#07150f;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.two{grid-template-columns:1fr}}
+@media(max-width:540px){.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:14px}.stat strong{font-size:1.35rem}.featuregrid,.steps{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.heroart{min-height:260px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="#home" style="text-decoration:none;color:var(--text)">🌿 FOREST<span>WATCH</span> INDIA</a>
+  <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+  <nav class="links" id="navLinks"><a href="#dashboard">Dashboard</a><a href="#satellite">Satellite</a><a href="#wildlife">Wildlife</a><a href="#fire">Fire</a><a href="#report">Report</a><a href="#awareness">Awareness</a></nav>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+  <div><div class="eyebrow">Forest & habitat monitoring • India</div>
+    <h1>Protecting forests.<br><span>Preserving life.</span></h1>
+    <p>An educational platform to understand forest-cover change, learn about wildlife habitats, explore fire information and encourage people to report environmental concerns.</p>
+    <div class="actions"><a class="btn" href="#dashboard">Explore dashboard</a><a class="btn secondary" href="#awareness">Learn how to help</a></div>
+    <p class="muted" style="font-size:.8rem;margin-top:18px">A student project for awareness and learning. It is not an official government monitoring or emergency-response service.</p>
+  </div>
+  <div class="heroart"><div class="heroquote">“A healthy forest is a home for countless lives.”</div></div>
+</section>
+
+<section class="wrap" id="dashboard">
+  <div class="sectionhead"><div class="eyebrow">01 / Overview</div><h2>Forest monitoring dashboard</h2><p>Explore key indicators and understand why regular forest monitoring matters. The sample cards below are illustrative, not live measurements.</p></div>
+  <div class="grid">
+    <div class="card stat"><div class="icon">🌳</div><small>Forest cover reference</small><strong>21.76%</strong><small>India • ISFR 2021, forest cover</small></div>
+    <div class="card stat"><div class="icon">🛰️</div><small>Monitoring approach</small><strong>Satellite</strong><small>Observe land-cover changes</small></div>
+    <div class="card stat"><div class="icon">🔥</div><small>Fire information</small><strong>NASA FIRMS</strong><small>Satellite-detected thermal alerts</small></div>
+    <div class="card stat"><div class="icon">🐅</div><small>Habitat focus</small><strong>Biodiversity</strong><small>Protect species and ecosystems</small></div>
+  </div>
+  <div class="two" style="margin-top:18px">
+    <div class="card"><h3>Illustrative forest-cover trend</h3><p class="muted" style="font-size:.82rem">Example values only — replace with verified data before presenting as research.</p><div class="chartbox"><canvas id="forestChart" aria-label="Illustrative forest cover chart"></canvas></div></div>
+    <div class="card"><h3>What should we monitor?</h3><div style="display:grid;gap:13px;margin-top:18px">
+      <div><span class="tag">Forest cover</span><p class="muted">Changes in tree-covered areas over time.</p></div>
+      <div><span class="tag">Habitat quality</span><p class="muted">Whether wildlife has connected, healthy places to live.</p></div>
+      <div><span class="tag">Fire activity</span><p class="muted">Thermal alerts that may need further verification.</p></div>
+      <div><span class="tag">Human activity</span><p class="muted">Reports of suspected clearing or damage for review.</p></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="wrap" id="satellite">
+ <div class="sectionhead"><div class="eyebrow">02 / Remote sensing</div><h2>Satellite forest monitoring</h2><p>Satellites help researchers compare images from different dates and identify possible changes in vegetation and land use.</p></div>
+ <div class="two">
+  <div class="card"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80" alt="Dense green forest canopy" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><h3>Forest area</h3><p class="muted">A satellite or aerial view can help establish a baseline for an area.</p></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80" alt="Forest landscape" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><h3>Change over time</h3><p class="muted">Comparing dates can reveal potential tree-cover loss. Cloud cover, seasons and image quality must be considered.</p></div>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>Explore real forest data</h3><p class="muted">Open these external platforms to explore actual maps and satellite-based information.</p><div class="maplinks"><a class="btn" target="_blank" rel="noopener" href="https://www.globalforestwatch.org/map/">Global Forest Watch map ↗</a><a class="btn secondary" target="_blank" rel="noopener" href="https://earthengine.google.com/">Google Earth Engine ↗</a></div></div>
+</section>
+
+<section class="wrap" id="wildlife">
+ <div class="sectionhead"><div class="eyebrow">03 / Biodiversity</div><h2>Wildlife & habitat protection</h2><p>Deforestation can fragment habitats, reduce food and shelter, and make it harder for wildlife populations to survive.</p></div>
+ <div class="featuregrid">
+  <article class="card feature"><img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=800&q=80" alt="Bengal tiger"><div><h3>Bengal tiger</h3><p>Needs large connected habitats with sufficient prey, water and cover.</p></div></article>
+  <article class="card feature"><img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?auto=format&fit=crop&w=800&q=80" alt="Asian elephant"><div><h3>Asian elephant</h3><p>Habitat corridors help elephants move between feeding and breeding areas.</p></div></article>
+  <article class="card feature"><img src="https://images.unsplash.com/photo-1516934024742-b461fba47600?auto=format&fit=crop&w=800&q=80" alt="Deer in natural habitat"><div><h3>Forest biodiversity</h3><p>Many plants, insects, birds and mammals depend on healthy forest ecosystems.</p></div></article>
+ </div>
+</section>
+
+<section class="wrap" id="fire">
+ <div class="sectionhead"><div class="eyebrow">04 / Fire awareness</div><h2>Forest fire information</h2><p>Satellite fire products can identify thermal anomalies. An alert is not always a confirmed forest fire and should be checked with local authorities.</p></div>
+ <div class="two">
+  <div class="card"><div style="font-size:2rem">🔥</div><h3>Understand fire alerts</h3><p class="muted">NASA FIRMS provides near-real-time active fire data from satellite observations. Data availability and update timing vary by satellite and product.</p><a class="btn" target="_blank" rel="noopener" href="https://firms.modaps.eosdis.nasa.gov/map/">Open NASA FIRMS map ↗</a></div>
+  <div class="card"><h3>Prevention basics</h3><ul class="muted"><li>Never leave campfires unattended.</li><li>Do not throw lit matches or cigarettes in forest areas.</li><li>Follow local forest department instructions.</li><li>Report smoke or fire to local emergency services / forest officials.</li></ul></div>
+ </div>
+</section>
+
+<section class="wrap" id="report">
+ <div class="sectionhead"><div class="eyebrow">05 / Community participation</div><h2>Report an environmental concern</h2><p>Share details of suspected tree cutting, habitat damage or other forest concerns. Do not enter private or sensitive personal information.</p></div>
+ <div class="card">
+  <div class="notice">Demo feature: reports are saved only in this browser on this device. They are not sent to forest officials or uploaded to a server.</div>
+  <form id="reportForm" style="margin-top:18px"><div class="formgrid">
+   <div class="field"><label for="state">State</label><select id="state" required><option value="">Select state</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Other / Union Territory</option></select></div>
+   <div class="field"><label for="district">District / area</label><input id="district" maxlength="80" placeholder="e.g. Pune district" required></div>
+   <div class="field"><label for="issue">Type of concern</label><select id="issue" required><option value="">Choose concern</option><option>Suspected tree cutting</option><option>Possible forest fire</option><option>Habitat damage</option><option>Waste / pollution</option><option>Other</option></select></div>
+   <div class="field"><label for="date">Date observed</label><input id="date" type="date" required></div>
+   <div class="field full"><label for="details">Description</label><textarea id="details" maxlength="700" placeholder="Describe what you observed (avoid confronting anyone)." required></textarea></div>
+   <div class="field full"><button class="btn" type="submit">Save demo report</button></div>
+  </div></form>
+  <div id="reportStatus" class="muted" role="status" style="margin-top:12px"></div><div id="reportList" class="reports"></div>
+ </div>
+</section>
+
+<section class="wrap" id="awareness">
+ <div class="sectionhead"><div class="eyebrow">06 / Take action</div><h2>Small actions. Lasting impact.</h2><p>Forest conservation needs informed communities, responsible choices and support for science-based protection.</p></div>
+ <div class="steps">
+  <div class="card step"><b>01</b><h3>Protect</h3><p class="muted">Respect protected areas and avoid damaging plants, wildlife or habitats.</p></div>
+  <div class="card step"><b>02</b><h3>Reduce</h3><p class="muted">Use paper thoughtfully, reuse materials and reduce waste.</p></div>
+  <div class="card step"><b>03</b><h3>Participate</h3><p class="muted">Join verified local conservation activities and share reliable information.</p></div>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>Learn from trusted sources</h3><ul class="muted">
+  <li><a href="https://www.fsi.nic.in/" target="_blank" rel="noopener">Forest Survey of India</a> — State of Forest Report and forest assessment.</li>
+  <li><a href="https://www.globalforestwatch.org/" target="_blank" rel="noopener">Global Forest Watch</a> — forest change maps and data.</li>
+  <li><a href="https://www.wii.gov.in/" target="_blank" rel="noopener">Wildlife Institute of India</a> — wildlife research and conservation.</li>
+  <li><a href="https://www.moef.gov.in/" target="_blank" rel="noopener">Ministry of Environment, Forest and Climate Change</a> — policies and programmes.</li>
+ </ul></div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footerin"><span>© 2026 ForestWatch India • Student project</span><span>Educational information only • Not an official alert service</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+// Small self-contained illustrative chart. Values are examples, not a time series of official data.
+function drawChart(){
+ const c=document.getElementById('forestChart'),ctx=c.getContext('2d'),w=c.clientWidth,h=c.clientHeight,dpr=window.devicePixelRatio||1;
+ c.width=w*dpr;c.height=h*dpr;ctx.scale(dpr,dpr);
+ const vals=[20.8,21.0,21.2,21.4,21.6,21.76],labs=['2011','2013','2015','2017','2019','2021'];
+ const pad={l:38,r:12,t:18,b:32},cw=w-pad.l-pad.r,ch=h-pad.t-pad.b;
+ ctx.strokeStyle='#345641';ctx.fillStyle='#a9c0af';ctx.font='11px Arial';
+ for(let i=0;i<4;i++){let y=pad.t+i*ch/3;ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.fillText((22.0-i*.5).toFixed(1),3,y+4)}
+ const x=i=>pad.l+i*cw/(vals.length-1),y=v=>pad.t+(22-v)/1.5*ch;
+ ctx.beginPath();vals.forEach((v,i)=>i?ctx.lineTo(x(i),y(v)):ctx.moveTo(x(i),y(v)));ctx.strokeStyle='#78d69a';ctx.lineWidth=3;ctx.stroke();
+ vals.forEach((v,i)=>{ctx.beginPath();ctx.arc(x(i),y(v),4,0,Math.PI*2);ctx.fillStyle='#b8f0c8';ctx.fill();ctx.fillStyle='#a9c0af';ctx.fillText(labs[i],x(i)-13,h-8)});
+}
+drawChart();window.addEventListener('resize',drawChart);
+
+// Local-only demo report storage. No data is transmitted.
+const form=document.getElementById('reportForm'),list=document.getElementById('reportList'),status=document.getElementById('reportStatus');
+function getReports(){try{return JSON.parse(localStorage.getItem('forestwatch_demo_reports')||'[]')}catch(e){return []}}
+function renderReports(){const items=getReports();list.innerHTML=items.length?'<h3>Saved on this device</h3>':'';items.slice().reverse().forEach(r=>{const el=document.createElement('div');el.className='reportitem';const title=document.createElement('strong');title.textContent=r.issue+' — '+r.district+', '+r.state;const p=document.createElement('p');p.className='muted';p.textContent=r.date+' · '+r.details;el.append(title,p);list.append(el)})}
+form.addEventListener('submit',e=>{e.preventDefault();const report={state:document.getElementById('state').value,district:document.getElementById('district').value.trim(),issue:document.getElementById('issue').value,date:document.getElementById('date').value,details:document.getElementById('details').value.trim()};const items=getReports();items.push(report);try{localStorage.setItem('forestwatch_demo_reports',JSON.stringify(items));status.textContent='Demo report saved in this browser only.';form.reset();renderReports()}catch(err){status.textContent='Could not save in this browser. Please check browser storage settings.'}});
+renderReports();
+</script>
+</body>
+</html>
